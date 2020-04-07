@@ -27,10 +27,31 @@
 </table>
 
 # Objectives
+* Create ExpressJS REST API server
+* Create middleware to wrap endpoints
+* Add JWT Authentication to middleware
 
 # Steps
+### Create basic RESt API server
+```javascript
+const express = require('express')
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => res.send('Hello World!'))
+app.listen(port, 
+    () => console.log(`Simple Express app listening on port ${port}!`))
+```
+![Run node server](Run node server.png)
+
+### Add endpoints
+
+### Generate JWT
+
+### Create Authentication Middleware
 
 # Youtube Video
+[![Video Demonstration](https://img.youtube.com/vi/wwDmAJsWMYM/0.jpg)](https://www.youtube.com/watch?v=wwDmAJsWMYM)
 
 # References
 1. [NodeJS JWT Authentication Tutorial](https://tutorialedge.net/nodejs/nodejs-jwt-authentication-tutorial/)
